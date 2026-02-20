@@ -1,24 +1,17 @@
-//
-//  ContentView.swift
-//  fruitApp
-//
-//  Created by COURS on 20/02/2026.
-//
 
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
+    @AppStorage("isOnboardingCompleted") var isOnboardingCompleted = false
+    @StateObject var viewModel = FruitViewModel()
 
-#Preview {
-    ContentView()
+    var body: some View {
+        if isOnboardingCompleted {
+            FruitListView()
+                .environmentObject(viewModel)
+        } else {
+            OnboardingView()
+                .environmentObject(viewModel)
+        }
+    }
 }

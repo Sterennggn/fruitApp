@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>Fruits</key>
+<array>
+
+<!-- BLUEBERRY -->
+<dict>
+<key>title</key>
+<string>Blueberry</string>
+<key>headline</key>
+<string>Blueberries are sweet, nutritious and wildly popular fruit all over the world.</string>
+<key>image</key>
+<string>blueberry</string>
+<key>gradientColors</key>
+<array>
+<string>ColorBlueberryLight</string>
+<string>ColorBlueberryDark</string>
+</array>
+<key>description</key>
+<string>Blueberries are perennial flowering plants with blue or purple berries. They are classified in the section Cyanococcus within the genus Vaccinium. Vaccinium also includes cranberries, bilberries, huckleberries and Madeira blueberries.
+
+Commercial blueberries—both wild (lowbush) and cultivated (highbush)—are all native to North America. The highbush varieties were introduced into Europe during the 1930s.
+
+Blueberries are usually prostrate shrubs that can vary in size from 10 centimeters (3.9 in) to 4 meters (13 ft) in height. In commercial production of blueberries, the species with small, pea-size berries growing on low-level bushes are known as "lowbush blueberries" (synonymous with "wild"), while the species with larger berries growing on taller cultivated bushes are known as "highbush blueberries".
+
+Canada is the leading producer of lowbush blueberries, while the United States produces some 40% of the world supply of highbush blueberries.
+
+USES
+
+Blueberries are sold fresh or are processed as individually quick frozen (IQF) fruit, purée, juice, or dried or infused berries. These may then be used in a variety of consumer goods, such as jellies, jams, blueberry pies, muffins, snack foods, or as an additive to breakfast cereals.
+
+Blueberry jam is made from blueberries, sugar, water, and fruit pectin. Blueberry sauce is a sweet sauce prepared using blueberries as a primary ingredient.
+
+Blueberry wine is made from the flesh and skin of the berry, which is fermented and then matured; usually the lowbush variety is used.
+
+NUTRIENTS
+
+Blueberries consist of 14% carbohydrates, 0.7% protein, 0.3% fat and 84% water (table). They contain only negligible amounts of micronutrients, with moderate levels (relative to respective Daily Values) (DV) of the essential dietary mineral manganese, vitamin C, vitamin K and dietary fiber (table).
+
+Generally, nutrient contents of blueberries are a low percentage of the DV (table). One serving provides a relatively low caloric value of 57 kcal with a glycemic load of 6.</string>
+<key>nutrition</key>
+<array>
+<string>240 kJ (57 kcal)</string>
+<string>9.96 g</string>
+<string>0.33 g</string>
+<string>0.74 g</string>
+<string>A, B1, B2, B3, B5, B6, B9, C, E, K</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Sodium, Zinc</string>
+</array>
+</dict>
+
+<!-- STRAWBERRY -->
+<dict>
+<key>title</key>
+<string>Strawberry</string>
+<key>headline</key>
+<string>Widely appreciated for its characteristic aroma, red color, juicy texture, and sweetness.</string>
+<key>image</key>
+<string>strawberry</string>
+<key>gradientColors</key>
+<array>
+<string>ColorStrawberryLight</string>
+<string>ColorStrawberryDark</string>
+</array>
+<key>description</key>
+<string>The garden strawberry (or simply strawberry; Fragaria × ananassa) is a widely grown hybrid species of the genus Fragaria, collectively known as the strawberries, which are cultivated worldwide for their fruit. The fruit is widely appreciated for its characteristic aroma, bright red color, juicy texture, and sweetness. It is consumed in large quantities, either fresh or in such prepared foods as jam, juice, pies, ice cream, milkshakes, and chocolates. Artificial strawberry flavorings and aromas are also widely used in products such as candy, soap, lip gloss, perfume, and many others.
+
+The strawberry is not, from a botanical point of view, a berry. Technically, it is an aggregate accessory fruit, meaning that the fleshy part is derived not from the plant's ovaries but from the receptacle that holds the ovaries. Each apparent "seed" (achene) on the outside of the fruit is actually one of the ovaries of the flower, with a seed inside it.
+
+CULINARY
+
+In addition to being consumed fresh, strawberries can be frozen or made into jam or preserves, as well as dried and used in prepared foods, such as cereal bars. Strawberries and strawberry flavorings are a popular addition to dairy products, such as strawberry milk, strawberry ice cream, strawberry milkshakes/smoothies and strawberry yogurts.
+
+In the United Kingdom, "strawberries and cream" is a popular dessert consumed at the Wimbledon tennis tournament. Strawberries and cream is also a staple snack in Mexico, usually available at ice cream parlors. In Sweden, strawberries are a traditional dessert served on St John's Day, also known as Midsummer's Eve.
+
+NUTRITION
+
+One serving (100 g) of strawberries contains approximately 33 kilocalories, is an excellent source of vitamin C, a good source of manganese, and provides several other vitamins and dietary minerals in lesser amounts.
+
+Strawberries contain a modest amount of essential unsaturated fatty acids in the achene (seed) oil.</string>
+<key>nutrition</key>
+<array>
+<string>136 kJ (33 kcal)</string>
+<string>4.89 g</string>
+<string>0.3 g</string>
+<string>0.67 g</string>
+<string>B1, B2, B3, B5, B6, B9, Choline, C, E, K</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Sodium, Zinc</string>
+</array>
+</dict>
+
+<!-- LEMON -->
+<dict>
+<key>title</key>
+<string>Lemon</string>
+<key>headline</key>
+<string>There's no doubt lemons are delicious, but does adding them to water make you healthier?</string>
+<key>image</key>
+<string>lemon</string>
+<key>gradientColors</key>
+<array>
+<string>ColorLemonLight</string>
+<string>ColorLemonDark</string>
+</array>
+<key>description</key>
+<string>The lemon, Citrus limon, is a species of small evergreen tree in the flowering plant family Rutaceae, native to South Asia, primarily North eastern India. Its fruits are round in shape.
+
+The tree's ellipsoidal yellow fruit is used for culinary and non-culinary purposes throughout the world, primarily for its juice, which has both culinary and cleaning uses. The pulp and rind are also used in cooking and baking. The juice of the lemon is about 5% to 6% citric acid, with a pH of around 2.2, giving it a sour taste. The distinctive sour taste of lemon juice makes it a key ingredient in drinks and foods such as lemonade and lemon meringue pie.
+
+NUTRITION
+
+Lemon is a rich source of vitamin C, providing 64% of the Daily Value in a 100 g reference amount. Other essential nutrients are low in content.
+
+Lemons contain numerous phytochemicals, including polyphenols, terpenes, and tannins. Lemon juice contains slightly more citric acid than lime juice (about 47 g/l), nearly twice the citric acid of grapefruit juice, and about five times the amount of citric acid found in orange juice.
+
+CULINARY
+
+Lemon juice, rind, and peel are used in a wide variety of foods and drinks. The whole lemon is used to make marmalade, lemon curd and lemon liqueur. Lemon slices and lemon rind are used as a garnish for food and drinks. Lemon zest, the grated outer rind of the fruit, is used to add flavor to baked goods, puddings, rice, and other dishes.
+
+JUICE
+
+Lemon juice is used to make lemonade, soft drinks, and cocktails. It is used in marinades for fish, where its acid neutralizes amines in fish by converting them into nonvolatile ammonium salts. In meat, the acid partially hydrolyzes tough collagen fibers, tenderizing it. In the United Kingdom, lemon juice is frequently added to pancakes, especially on Shrove Tuesday.
+
+Lemon juice is also used as a short-term preservative on certain foods that tend to oxidize and turn brown after being sliced, such as apples, bananas, and avocados, where its acid denatures the enzymes.</string>
+<key>nutrition</key>
+<array>
+<string>121 kJ (29 kcal)</string>
+<string>2.5 g</string>
+<string>0.3 g</string>
+<string>1.1 g</string>
+<string>B1, B2, B3, B5, B6, B9, C, Choline</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Zinc</string>
+</array>
+</dict>
+
+<!-- PLUM -->
+<dict>
+<key>title</key>
+<string>Plum</string>
+<key>headline</key>
+<string>Plums are a very nutritious fruit. An excellent source of vitamins, minerals, fiber and antioxidants.</string>
+<key>image</key>
+<string>plum</string>
+<key>gradientColors</key>
+<array>
+<string>ColorPlumLight</string>
+<string>ColorPlumDark</string>
+</array>
+<key>description</key>
+<string>A plum is a fruit of the subgenus Prunus of the genus Prunus. The subgenus is distinguished from other subgenera (peaches, cherries, bird cherries, etc.) in the shoots having terminal bud and solitary side buds (not clustered), the flowers in groups of one to five together on short stems, and the fruit having a groove running down one side and a smooth stone (or pit).
+
+Mature plum fruit may have a dusty-white waxy coating that gives them a glaucous appearance. This is an epicuticular wax coating and is known as "wax bloom". Dried plum fruits are called "dried plums" or prunes, although, in many countries, prunes are a distinct type of dried plum having a wrinkled appearance.
+
+DESCRIPTION
+
+Plums are a diverse group of species. The commercially important plum trees are medium-sized, usually pruned to 5–6 metres height. The tree is of medium hardiness. Without pruning, the trees can reach 12 metres in height and spread across 10 metres. They blossom in different months in different parts of the world; for example, in about January in Taiwan and early April in the United Kingdom.
+
+Fruits are usually of medium size, between 2 and 7 centimetres in diameter, globose to oval. The flesh is firm and juicy. The fruit's peel is smooth, with a natural waxy surface that adheres to the flesh. The plum is a drupe, meaning its fleshy fruit surrounds a single hard seed.
+
+CULTIVATION
+
+When it flowers in the early spring, a plum tree will be covered in blossoms, and in a good year approximately 50% of the flowers will be pollinated and become plums. Flowering starts after 80 growing degree days.
+
+The taste of the plum fruit ranges from sweet to tart; the skin itself may be particularly tart. It is juicy and can be eaten fresh or used in jam-making or other recipes. Plum juice can be fermented into plum wine. In central England, a cider-like alcoholic beverage known as plum jerkum is made from plums.</string>
+<key>nutrition</key>
+<array>
+<string>192 kJ (46 kcal)</string>
+<string>9.92 g</string>
+<string>0.28 g</string>
+<string>0.7 g</string>
+<string>A, B1, B2, B3, B5, B6, B9, C, E, K</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Sodium, Zinc</string>
+</array>
+</dict>
+
+<!-- LIME -->
+<dict>
+<key>title</key>
+<string>Lime</string>
+<key>headline</key>
+<string>Sour, round, and bright green citrus fruits. Limes are high in vitamin C, antioxidants, and other nutrients.</string>
+<key>image</key>
+<string>lime</string>
+<key>gradientColors</key>
+<array>
+<string>ColorLimeLight</string>
+<string>ColorLimeDark</string>
+</array>
+<key>description</key>
+<string>A lime is a citrus fruit, which is typically round, green in color, 3–6 centimetres in diameter, and contains acidic juice vesicles.
+
+There are several species of citrus trees whose fruits are called limes, including the Key lime (Citrus aurantiifolia), Persian lime, kaffir lime, and desert lime. Limes are a rich source of vitamin C, are sour, and are often used to accent the flavours of foods and beverages. They are grown year-round.
+
+CULTIVATION
+
+Limes have higher contents of sugars and acids than lemons do. Lime juice may be squeezed from fresh limes, or purchased in bottles in both unsweetened and sweetened varieties. Lime juice is used to make limeade, and as an ingredient in many cocktails.
+
+Lime pickles are an integral part of Indian cuisine. South Indian cuisine is heavily based on lime; having either lemon pickle or lime pickle is considered an essential of Onam Sadhya.
+
+In cooking, lime is valued both for the acidity of its juice and the floral aroma of its zest. It is a common ingredient in authentic Mexican, Vietnamese and Thai dishes. Lime soup is a traditional dish from the Mexican state of Yucatan. It is also used for its pickling properties in ceviche.
+
+The use of dried limes (called black lime or loomi) as a flavouring is typical of Persian cuisine and Iraqi cuisine, as well as in Persian Gulf-style baharat.
+
+Lime is an ingredient of many cuisines from India, and many varieties of pickles are made, e.g. sweetened lime pickle, salted pickle, and lime chutney.
+
+Key lime gives the character flavoring to the American dessert known as Key lime pie. Lime extracts and lime essential oils are frequently used in perfumes, cleaning products, and aromatherapy.</string>
+<key>nutrition</key>
+<array>
+<string>126 kJ (30 kcal)</string>
+<string>1.7 g</string>
+<string>0.2 g</string>
+<string>0.7 g</string>
+<string>B1, B2, B3, B5, B6, B9, C</string>
+<string>Calcium, Iron, Magnasium, Phosphorus, Potassium, Sodium</string>
+</array>
+</dict>
+
+<!-- POMEGRANATE -->
+<dict>
+<key>title</key>
+<string>Pomegranate</string>
+<key>headline</key>
+<string>Sweet, bell-shaped fruits that have been enjoyed since ancient times. They can be eaten crisp or soft.</string>
+<key>image</key>
+<string>pomegranate</string>
+<key>gradientColors</key>
+<array>
+<string>ColorPomegranateLight</string>
+<string>ColorPomegranateDark</string>
+</array>
+<key>description</key>
+<string>The pomegranate (Punica granatum) is a fruit-bearing deciduous shrub in the family Lythraceae, subfamily Punicoideae, that grows between 5 and 10 m tall.
+
+The pomegranate originated in the region extending from Iran to northern India, and has been cultivated since ancient times throughout the Mediterranean region. It was introduced into Spanish America in the late 16th century and into California by Spanish settlers in 1769.
+
+The fruit is typically in season in the Northern Hemisphere from September to February, and in the Southern Hemisphere from March to May. As intact sarcotestas or juice, pomegranates are used in baking, cooking, juice blends, meal garnishes, smoothies, and alcoholic beverages, such as cocktails and wine.
+
+DESCRIPTION
+
+Red-purple in color, the pomegranate fruit husk has two parts: an outer, hard pericarp, and an inner, spongy mesocarp (white "albedo"), which comprises the fruit inner wall where seeds attach. The number of seeds in a pomegranate can vary from 200 to about 1,400.
+
+Botanically, the edible fruit is a berry with seeds and pulp produced from the ovary of a single flower. The fruit is intermediate in size between a lemon and a grapefruit, 5–12 cm in diameter with a rounded shape and thick, reddish husk.
+
+CULTIVATION
+
+Pomegranate is grown for its fruit crop, and as ornamental trees and shrubs in parks and gardens. Pomegranates are drought-tolerant, and can be grown in dry areas with either a Mediterranean winter rainfall climate or in summer rainfall climates. They can be tolerant of moderate frost, down to about −12 °C (10 °F).</string>
+<key>nutrition</key>
+<array>
+<string>346 kJ (83 kcal)</string>
+<string>13.67 g</string>
+<string>1.17 g</string>
+<string>1.67 g</string>
+<string>B1, B2, B3, B5, B6, B9, C, E, K</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Sodium, Zinc</string>
+</array>
+</dict>
+
+<!-- PEAR -->
+<dict>
+<key>title</key>
+<string>Pear</string>
+<key>headline</key>
+<string>Sweet, bell-shaped fruits that have been enjoyed since ancient times. They can be eaten crisp or soft.</string>
+<key>image</key>
+<string>pear</string>
+<key>gradientColors</key>
+<array>
+<string>ColorPearLight</string>
+<string>ColorPearDark</string>
+</array>
+<key>description</key>
+<string>The pear tree and shrub are a species of genus Pyrus, in the family Rosaceae, bearing the pomaceous fruit of the same name. Several species of pear are valued for their edible fruit and juices while others are cultivated as trees.
+
+The tree is medium-sized and native to coastal as well as mildly temperate regions of Europe, north Africa and Asia. Pear wood is one of the preferred materials in the manufacture of high-quality woodwind instruments and furniture.
+
+About 3000 known varieties of pears are grown worldwide. The fruit is consumed fresh, canned, as juice, and dried.
+
+DESCRIPTION
+
+The pear is native to coastal and mildly temperate regions of the Old World, from western Europe and north Africa east right across Asia. It is a medium-sized tree, reaching 10–17 metres tall, often with a tall, narrow crown; a few species are shrubby.
+
+The leaves are alternately arranged, simple, 2–12 centimetres long, glossy green on some species, densely silvery-hairy in some others; leaf shape varies from broad oval to narrow lanceolate. Most pears are deciduous, but one or two species in southeast Asia are evergreen.
+
+CULTIVATION
+
+According to Pear Bureau Northwest, about 3000 known varieties of pears are grown worldwide. The pear is normally propagated by grafting a selected variety onto a rootstock, which may be of a pear variety or quince. Quince rootstocks produce smaller trees, which is often desirable in commercial orchards or domestic gardens.
+
+For new varieties the flowers can be cross-bred to preserve or combine desirable traits. The fruit of the pear is produced on spurs, which appear on shoots more than one year old.</string>
+<key>nutrition</key>
+<array>
+<string>239 kJ (57 kcal)</string>
+<string>9.75 g</string>
+<string>0.14 g</string>
+<string>0.36 g</string>
+<string>B1, B2, B3, B5, B6, B9, C, E, K</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Sodium, Zinc</string>
+</array>
+</dict>
+
+<!-- GOOSEBERRY -->
+<dict>
+<key>title</key>
+<string>Gooseberry</string>
+<key>headline</key>
+<string>Sweet, bell-shaped fruits that have been enjoyed since ancient times. They can be eaten crisp or soft.</string>
+<key>image</key>
+<string>gooseberry</string>
+<key>gradientColors</key>
+<array>
+<string>ColorGooseberryLight</string>
+<string>ColorGooseberryDark</string>
+</array>
+<key>description</key>
+<string>The gooseberry, with scientific names Ribes uva-crispa (and syn. Ribes grossularia), is a species of Ribes (which also includes the currants).
+
+It is native to Europe, the Caucasus and northern Africa. The species is also sparingly naturalized in scattered locations in North America. Gooseberry bushes produce an edible fruit and are grown on both a commercial and domestic basis. Its native distribution is unclear, since it may have escaped from cultivation and become naturalized.
+
+Although usually placed as a subgenus within Ribes, a few taxonomists treat Grossularia as a separate genus, although hybrids between gooseberry and blackcurrant (e.g., the jostaberry) are possible. The subgenus Grossularia differs somewhat from currants, chiefly in their spiny stems, and in that their flowers grow one to three together on short stems, not in racemes.
+
+CULTIVATION
+
+One method of propagating gooseberries is by cuttings rather than raising from seed; cuttings planted in the autumn will take root quickly and can begin to bear fruit within a few years. Those growing from seeds will rapidly produce healthy heavily yielding bushes. Pruning should be carried out to allow light in and give the new growth for next year's branches an opportunity to grow. Fruit is produced on lateral spurs and on the previous year's shoots.
+
+Heavy nitrogen composting must be avoided as too much nitrogen will produce extensive growth and weaken the bush. This will make the bush susceptible to mildew. The fruit should best be picked off when large to reach maximum sweetness.
+
+CULINARY
+
+Gooseberries are edible and can be eaten as-is, or used as an ingredient in desserts, such as pies, fools and crumbles. Early pickings are generally sour and more appropriate for culinary use. They are also used to flavour beverages such as sodas, flavoured waters, or milk, and can be made into fruit wines and teas. Gooseberries can be preserved in the form of jams, dried fruit, or as the primary or a secondary ingredient in pickling.</string>
+<key>nutrition</key>
+<array>
+<string>184 kJ (44 kcal)</string>
+<string>6.15 g</string>
+<string>0.58 g</string>
+<string>0.88 g</string>
+<string>A, B1, B2, B3, B5, B6, B9, C, E</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Sodium, Zinc</string>
+</array>
+</dict>
+
+<!-- MANGO -->
+<dict>
+<key>title</key>
+<string>Mango</string>
+<key>headline</key>
+<string>Sweet, bell-shaped fruits that have been enjoyed since ancient times. They can be eaten crisp or soft.</string>
+<key>image</key>
+<string>mango</string>
+<key>gradientColors</key>
+<array>
+<string>ColorMangoLight</string>
+<string>ColorMangoDark</string>
+</array>
+<key>description</key>
+<string>A mango is a juicy stone fruit (drupe) produced from numerous species of tropical trees belonging to the flowering plant genus Mangifera, cultivated mostly for their edible fruit. Most of these species are found in nature as wild mangoes. The genus belongs to the cashew family Anacardiaceae. Mangoes are native to South Asia, from where the "common mango" or "Indian mango", Mangifera indica, has been distributed worldwide to become one of the most widely cultivated fruits in the tropics.
+
+Worldwide, there are several hundred cultivars of mango. Depending on the cultivar, mango fruit varies in size, shape, sweetness, skin color, and flesh color which may be pale yellow, gold, or orange. Mango is the national fruit of India and Pakistan, and the national tree of Bangladesh. It is the unofficial national fruit of the Philippines.
+
+DESCRIPTION
+
+Mango trees grow to 35–40 m tall, with a crown radius of 10 m. The trees are long-lived, as some specimens still fruit after 300 years. The leaves are evergreen, alternate, simple, 15–35 cm long, and 6–16 cm broad; when the leaves are young they are orange-pink, rapidly changing to a dark, glossy red, then dark green as they mature. Over 500 varieties of mangoes are known, many of which ripen in summer, while some give a double crop. The fruit takes four to five months from flowering to ripen.
+
+CULTIVATION
+
+Mangoes have been cultivated in South Asia for thousands of years and reached Southeast Asia between the fifth and fourth centuries BCE. By the 10th century CE, cultivation had begun in East Africa.
+
+The mango is now cultivated in most frost-free tropical and warmer subtropical climates; almost half of the world's mangoes are cultivated in India alone, with the second-largest source being China. Other cultivators include North America (in South Florida and California's Coachella Valley), South and Central America, the Caribbean, Hawai'i, south, west, and central Africa, Australia, China, South Korea, Pakistan, Bangladesh, and Southeast Asia.
+
+CULINARY
+
+There are many hundreds of named mango cultivars. In mango orchards, several cultivars are often grown in order to improve pollination. Many desired cultivars are monoembryonic and must be propagated by grafting or they do not breed true. A common monoembryonic cultivar is 'Alphonso', an important export product, considered as "the king of mangoes".</string>
+<key>nutrition</key>
+<array>
+<string>250 kJ (60 kcal)</string>
+<string>13.7 g</string>
+<string>0.38 g</string>
+<string>0.82 g</string>
+<string>A, B1, B2, B3, B5, B6, B9, C, E, K</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Sodium, Zinc</string>
+</array>
+</dict>
+
+<!-- WATERMELON -->
+<dict>
+<key>title</key>
+<string>Watermelon</string>
+<key>headline</key>
+<string>Sweet, bell-shaped fruits that have been enjoyed since ancient times. They can be eaten crisp or soft.</string>
+<key>image</key>
+<string>watermelon</string>
+<key>gradientColors</key>
+<array>
+<string>ColorWatermelonLight</string>
+<string>ColorWatermelonDark</string>
+</array>
+<key>description</key>
+<string>Watermelon (Citrullus lanatus) is a plant species in the family Cucurbitaceae, a vine-like flowering plant originally domesticated in West Africa. It is a highly cultivated fruit worldwide, having more than 1000 varieties.
+
+Watermelon is a scrambling and trailing vine in the flowering plant family Cucurbitaceae. There is evidence from seeds in Pharaoh tombs of watermelon cultivation in Ancient Egypt. Watermelon is grown in favorable climates from tropical to temperate regions worldwide for its large edible fruit, which is a berry with a hard rind and no internal divisions, and is botanically called a pepo.
+
+The sweet, juicy flesh is usually deep red to pink, with many black seeds, although seedless varieties exist. The fruit can be eaten raw or pickled, and the rind is edible after cooking. It is commonly consumed as a juice or as an ingredient in mixed beverages.
+
+DESCRIPTION
+
+The watermelon is an annual that has a prostrate or climbing habit. Stems are up to 3 metres long and new growth has yellow or brown hairs. Leaves are 60 to 200 millimetres long and 40 to 150 mm wide. These usually have three lobes which are themselves lobed or doubly lobed. Plants have both male and female flowers on 40-millimetre-long hairy stalks. These are yellow, and greenish on the back.
+
+Wild plants have fruits up to 20 cm in diameter, while cultivated varieties may exceed 60 cm. The rind of the fruit is mid- to dark green and usually mottled or striped, and the flesh, containing numerous pips spread throughout the inside, can be red or pink (most commonly), orange, yellow, green or white.
+
+CULINARY
+
+Watermelons are plants grown in climates from tropical to temperate, needing temperatures higher than about 25 °C (77 °F) to thrive. On a garden scale, seeds are usually sown in pots under cover and transplanted into well-drained sandy loam with a pH between 5.5 and 7, and medium levels of nitrogen.</string>
+<key>nutrition</key>
+<array>
+<string>127 kJ (30 kcal)</string>
+<string>6.2 g</string>
+<string>0.15 g</string>
+<string>0.61 g</string>
+<string>A, B1, B2, B3, B5, B6, C</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Sodium, Zinc</string>
+</array>
+</dict>
+
+<!-- CHERRY -->
+<dict>
+<key>title</key>
+<string>Cherry</string>
+<key>headline</key>
+<string>Sweet, bell-shaped fruits that have been enjoyed since ancient times. They can be eaten crisp or soft.</string>
+<key>image</key>
+<string>cherry</string>
+<key>gradientColors</key>
+<array>
+<string>ColorCherryLight</string>
+<string>ColorCherryDark</string>
+</array>
+<key>description</key>
+<string>A cherry is the fruit of many plants of the genus Prunus, and is a fleshy drupe (stone fruit). Commercial cherries are obtained from cultivars of several species, such as the sweet Prunus avium and the sour Prunus cerasus.
+
+The name 'cherry' also refers to the cherry tree and its wood, and is sometimes applied to almonds and visually similar flowering trees in the genus Prunus, as in "ornamental cherry" or "cherry blossom". Wild cherry may refer to any of the cherry species growing outside cultivation, although Prunus avium is often referred to specifically by the name "wild cherry" in the British Isles.
+
+CULINARY
+
+The cultivated forms are of the species sweet cherry (P. avium) to which most cherry cultivars belong, and the sour cherry (P. cerasus), which is used mainly for cooking. Both species originate in Europe and western Asia; they usually do not cross-pollinate. Some other species, although having edible fruit, are not grown extensively for consumption, except in northern regions where the two main species will not grow.
+
+Irrigation, spraying, labor, and their propensity to damage from rain and hail make cherries relatively expensive. Nonetheless, demand is high for the fruit. In commercial production, sour cherries, as well as sweet cherries sometimes, are harvested by using a mechanized "shaker". Hand picking is also widely used for sweet as well as sour cherries to harvest the fruit to avoid damage to both fruit and trees.
+
+Common rootstocks include Mazzard, Mahaleb, Colt, and Gisela Series, a dwarfing rootstock that produces trees significantly smaller than others, only 8 to 10 feet tall. Sour cherries require no pollenizer, while few sweet varieties are self-fertile.
+
+A cherry tree will take three to four years once it is planted in the orchard to produce its first crop of fruit, and seven years to attain full maturity.</string>
+<key>nutrition</key>
+<array>
+<string>209 kJ (50 kcal)</string>
+<string>8.5 g</string>
+<string>0.3 g</string>
+<string>1 g</string>
+<string>A, B1, B2, B3, B5, B6, B9, C, K</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Sodium, Zinc</string>
+</array>
+</dict>
+
+<!-- GRAPEFRUIT -->
+<dict>
+<key>title</key>
+<string>Grapefruit</string>
+<key>headline</key>
+<string>Sweet, bell-shaped fruits that have been enjoyed since ancient times. They can be eaten crisp or soft.</string>
+<key>image</key>
+<string>grapefruit</string>
+<key>gradientColors</key>
+<array>
+<string>ColorGrapefruitLight</string>
+<string>ColorGrapefruitDark</string>
+</array>
+<key>description</key>
+<string>The grapefruit (Citrus × paradisi) is a subtropical citrus tree known for its relatively large sour to semisweet, somewhat bitter fruit. Grapefruit is a citrus hybrid originating in Barbados as an accidental cross between the sweet orange (C. sinensis) and pomelo (or shaddock; C. maxima), both of which were introduced from Asia in the 17th century. When found, it was nicknamed the "forbidden fruit". Frequently, it is misidentified as the very similar parent species, pomelo.
+
+The "grape" part of the name alludes to clusters of fruit on the tree that often appear similar to grape clusters. The interior flesh is segmented and varies in color from white to yellow to pink to red.
+
+DESCRIPTION
+
+The evergreen grapefruit trees usually grow to around 5–6 m tall, although they may reach 13–15 m. The leaves are glossy, dark green, long (up to 15 cm), and thin. It produces 5 cm white four-petaled flowers. The fruit is yellow-orange skinned and generally, an oblate spheroid in shape; it ranges in diameter from 10 to 15 cm. The flesh is segmented and acidic, varying in color depending on the cultivars, which include white, pink, and red pulps of varying sweetness (generally, the redder varieties are the sweetest).
+
+CULINARY
+
+Grapefruit varieties are differentiated by the flesh color of fruit they produce. Common varieties are red, white, and pink pulp colors. Flavors range from highly acidic and somewhat sour to sweet and tart, resulting from composition of sugars (mainly sucrose), organic acids (mainly citric acid), and monoterpenes and sesquiterpenes providing aromas.
+
+Raw grapefruit is 90% water, 8% carbohydrates, 1% protein, and negligible fat. In a 100-g reference amount, raw grapefruit provides 33 Calories and is a rich source of vitamin C (40% of the Daily Value).
+
+In Costa Rica, especially in Atenas, grapefruit are often cooked to remove their sourness, rendering them as sweets; they are also stuffed with dulce de leche, resulting in a dessert called toronja rellena (stuffed grapefruit).</string>
+<key>nutrition</key>
+<array>
+<string>138 kJ (33 kcal)</string>
+<string>7.31 g</string>
+<string>0.10 g</string>
+<string>0.8 g</string>
+<string>B1, B2, B3, B5, B6, B9, C, E</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Zinc</string>
+</array>
+</dict>
+
+<!-- APPLE -->
+<dict>
+<key>title</key>
+<string>Apple</string>
+<key>headline</key>
+<string>Apples are one of the most popular, and exceptionally healthy fruit for good reason.</string>
+<key>image</key>
+<string>apple</string>
+<key>gradientColors</key>
+<array>
+<string>ColorAppleLight</string>
+<string>ColorAppleDark</string>
+</array>
+<key>description</key>
+<string>An apple is an edible fruit produced by an apple tree (Malus domestica). Apple trees are cultivated worldwide and are the most widely grown species in the genus Malus. The tree originated in Central Asia, where its wild ancestor, Malus sieversii, is still found today. Apples have been grown for thousands of years in Asia and Europe and were brought to North America by European colonists. Apples have religious and mythological significance in many cultures, including Norse, Greek and European Christian tradition.
+
+DESCRIPTION
+
+The apple is a deciduous tree, generally standing 2 to 4.5 m tall in cultivation and up to 9 m in the wild. When cultivated, the size, shape and branch density are determined by rootstock selection and trimming method. The leaves are alternately arranged dark green-colored simple ovals with serrated margins and slightly downy undersides.
+
+Blossoms are produced in spring simultaneously with the budding of the leaves and are produced on spurs and some long shoots. The 3 to 4 cm flowers are white with a pink tinge that gradually fades, five petaled, with an inflorescence consisting of a cyme with 4–6 flowers. The central flower of the inflorescence is called the "king bloom"; it opens first and can develop a larger fruit.
+
+CULTIVATION
+
+There are more than 7,500 known cultivars of apples. Cultivars vary in their yield and the ultimate size of the tree, even when grown on the same rootstock. Different cultivars are available for temperate and subtropical climates.
+
+Most cultivars are bred for eating fresh (dessert apples), though some are cultivated specifically for cooking (cooking apples) or producing cider. Cider apples are typically too tart and astringent to eat fresh, but they give the beverage a rich flavor that dessert apples cannot.
+
+Commercially popular apple cultivars are soft but crisp. Other desirable qualities in modern commercial apple breeding are a colorful skin, absence of russeting, ease of shipping, lengthy storage ability, high yields, disease resistance, common apple shape, and developed flavor.</string>
+<key>nutrition</key>
+<array>
+<string>218 kJ (52 kcal)</string>
+<string>10.39 g</string>
+<string>0.17 g</string>
+<string>0.26 g</string>
+<string>A, B1, B2, B3, B5, B6, B9, C, E, K</string>
+<string>Calcium, Iron, Magnasium, Manganese, Phosphorus, Potassium, Sodium, Zinc</string>
+</array>
+</dict>
+
+</array>
+</dict>
+</plist>
